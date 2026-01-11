@@ -1,0 +1,16 @@
+﻿@model string
+
+@{
+    ViewData["Title"] = "Registration Successful";
+}
+
+<h2>Congratulations @Model!</h2>
+
+<p>
+    Your account has been created successfully!
+    You can now log in!
+</p>
+
+<a asp-controller="User" asp-action="Index" class="btn btn-primary">
+    Go to Login
+</a>

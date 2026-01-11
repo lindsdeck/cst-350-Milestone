@@ -1,0 +1,21 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@using Microsoft.AspNetCore.Http
+@{
+
+    <h1>Game Play</h1>
+    <p>Welcome!! You are now able to start playing the game. Congratulations!!</p>
+
+    string? user = Context.Session.GetString("User");
+    if (string.IsNullOrEmpty(user))
+    {
+        <p>You are not logged in</p>
+    }
+    else
+    {
+        <p> You are logged in as:</p>
+
+        <pre>@user</pre>
+    }
+}
